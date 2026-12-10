@@ -4,19 +4,12 @@
 这是一个娱乐向工具，
 这是一个娱乐向工具，
 这是一个娱乐向工具，
-这是一个娱乐向工具，
-这是一个娱乐向工具，
-这是一个娱乐向工具，
-这是一个娱乐向工具，
-这是一个娱乐向工具，
-这是一个娱乐向工具，
-请不要较真
-bug可能很多。
-和朋友聊天，突然冒出这么个想法。
+请不要较真，和朋友聊天，突然冒出这么个想法。
 于是抽时间压力codex做了个。
+目前不知道为什么，大陆版微信是用不了的，大陆版节点的焦点、可见、可编辑和启用标记全都为假，也没有回填动作。但是play版微信又可以用。
 使用用户现有的输入法，不需要 Root、Shizuku、ADB 或厂商私有接口。GPL-3.0-only，通过 GitHub Releases 分发；无账号、广告、遥测或官方中转服务器。
 
-压力Codex制作。当前版本为 **V1.2**。最低支持 Android 9（API 28），Android 13+ 可使用无障碍输入法接口核对组词和选区。设备验证及限制见 [验证记录](docs/VALIDATION.md) 和 [兼容性](docs/COMPATIBILITY.md)。
+最低支持 Android 9（API 28），Android 13+ 可使用无障碍输入法接口核对组词和选区。设备验证及限制见 [验证记录](docs/VALIDATION.md) 和 [兼容性](docs/COMPATIBILITY.md)。
 
 ## 当前实现
 
@@ -40,24 +33,5 @@ bug可能很多。
 3. 保留原输入法，在其他应用的普通输入框输入“晚安”或 `/gg`，点击悬浮栏“本地”，核对预览后回填。
 4. 在线 AI 需先自行配置协议、服务地址、密钥和模型。选好风格后点击悬浮栏“AI”，在预览面板查看请求状态和结果，再确认回填。
 5. 自动处理默认关闭（仅在Android17 Chrome浏览器搜索栏测试过）开启后仅在组词与输入连接可核对时自动生成预览，写入仍须确认。Android 9–12 使用手动预览。工具不会点击发送。自绘、受保护、WebView 或未正确实现无障碍编辑能力的输入框可能拒绝操作。
-## 开发
-
-```sh
-# JDK 17 + Android SDK platform 35 / build-tools 35.0.0
-./gradlew :core:test :app:testDebugUnitTest :app:lintDebug :app:assembleDebug
-./gradlew :test-editor:assembleDebug :app:assembleDebugAndroidTest
-```
-
-Windows 使用 `gradlew.bat`；当前工作区提供 `tools/build-local.ps1` 自动使用 `.tools` 内的开发工具。构建详情和签名见 [BUILDING](docs/BUILDING.md)。
-
-| 模块 | 职责 |
-| --- | --- |
-| `core` | 文本模型、写入门禁、规则、触发、工作流、严格资源编解码 |
-| `app/input` | 无障碍会话、组词状态、请求生命周期与回填 |
-| `app/ui` | Material 3 设置及独立的原生悬浮工具栏 |
-| `app/ai` | 可扩展 HTTP Provider Adapter |
-| `app/data` | 密钥、模型配置、资源、仓库和模型文件引用 |
-| `app/extension` + `extension-api` | 可选 Local Provider IPC 和签名信任 |
-| `test-editor` | 独立应用的跨进程测试编辑器 |
 
 [模块接口](docs/ARCHITECTURE.md) · [资源格式](docs/RESOURCE_FORMAT.md) · [隐私](PRIVACY.md) · [路线图](docs/ROADMAP.md) · [贡献](CONTRIBUTING.md) · [更新记录](CHANGELOG.md) · [第三方许可](THIRD_PARTY_NOTICES.md)。
