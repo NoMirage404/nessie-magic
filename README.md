@@ -2,7 +2,7 @@
 
 轻量、跨输入法、模型无关的 Android 文本增强工具。使用用户现有的输入法，不需要 Root、Shizuku、ADB 或厂商私有接口。GPL-3.0-only，通过 GitHub Releases 分发；无账号、广告、遥测或官方中转服务器。
 
-当前版本为 **V1.2**。最低支持 Android 9（API 28），Android 13+ 可使用无障碍输入法接口核对组词和选区。设备验证及限制见 [验证记录](docs/VALIDATION.md) 和 [兼容性](docs/COMPATIBILITY.md)。
+压力Codex制作。当前版本为 **V1.2**。最低支持 Android 9（API 28），Android 13+ 可使用无障碍输入法接口核对组词和选区。设备验证及限制见 [验证记录](docs/VALIDATION.md) 和 [兼容性](docs/COMPATIBILITY.md)。
 
 ## 当前实现
 
