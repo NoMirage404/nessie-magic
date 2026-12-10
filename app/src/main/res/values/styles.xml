@@ -1,0 +1,15 @@
+<resources>
+    <style name="Theme.InputWeave" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="materialButtonStyle">@style/Widget.Material3.Button.TonalButton</item>
+        <item name="colorPrimary">@color/nessie_primary</item>
+        <item name="colorSecondary">@color/nessie_primary</item>
+        <item name="colorPrimaryContainer">@color/nessie_primary_container</item>
+        <item name="colorSecondaryContainer">@color/nessie_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/nessie_on_container</item>
+        <item name="colorOnSecondaryContainer">@color/nessie_on_container</item>
+        <item name="colorSurface">@color/nessie_surface</item>
+        <item name="android:windowBackground">@color/nessie_surface</item>
+        <item name="android:fontFamily">sans</item><item name="android:windowLightStatusBar">?attr/isLightTheme</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

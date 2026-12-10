@@ -1,0 +1,4 @@
+{
+  "schemaVersion": 1, "kind": "trigger", "id": "idle", "name": "停止输入 800ms", "enabled": true, "debounceMs": 800,
+  "conditions": [{"kind": "IDLE"}], "combination": "ALL", "allowPackages": [], "denyPackages": [], "dependencies": []
+}

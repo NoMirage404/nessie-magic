@@ -1,0 +1,6 @@
+<resources>
+    <color name="nessie_primary">#99D899</color>
+    <color name="nessie_primary_container">#245029</color>
+    <color name="nessie_on_container">#B6F2B2</color>
+    <color name="nessie_surface">#101510</color>
+</resources>

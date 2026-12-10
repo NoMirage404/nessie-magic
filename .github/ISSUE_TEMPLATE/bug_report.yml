@@ -1,0 +1,21 @@
+name: Bug / compatibility report
+description: Reproduce with invented text and remove all secrets
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: Android / device / IME / target app / Nessie Magic versions
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps using invented non-private text
+      description: Include composition status, expected/observed behavior and manual/automatic mode. Never include keys or personal messages.
+    validations:
+      required: true
+  - type: textarea
+    id: measurements
+    attributes:
+      label: Optional measurements
+      description: Include method, duration, build type and process state. Do not invent performance data.

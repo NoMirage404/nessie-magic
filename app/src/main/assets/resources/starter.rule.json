@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1, "kind": "rule", "id": "starter", "name": "入门离线规则", "version": "1.0.0", "conflict": "SEQUENTIAL", "dependencies": [],
+  "rules": [
+    {"id": "goodnight", "name": "晚安颜文字", "match": "KEYWORD", "pattern": "晚安", "action": "RANDOM_EMOTICON", "choices": [" (｡･ω･｡)ﾉ♡", " ( ˘ω˘ )", " (๑´ㅂ`๑)"], "maxExecutions": 1},
+    {"id": "gg", "name": "快捷短语 /gg", "match": "COMMAND", "pattern": "/gg", "action": "EXPAND", "value": "感谢，合作愉快！", "maxExecutions": 1},
+    {"id": "date", "name": "日期 /date", "match": "COMMAND", "pattern": "/date", "action": "DATETIME", "value": "{{date}}", "maxExecutions": 1}
+  ]
+}

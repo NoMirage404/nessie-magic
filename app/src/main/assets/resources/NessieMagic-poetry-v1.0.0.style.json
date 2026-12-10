@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "kind": "style",
+  "id": "style-3b65096a-271d-4541-bd03-a80c5224dd80",
+  "name": "诗词",
+  "author": "Mirage404",
+  "version": "1.0.0",
+  "description": "根据原文联想并给出贴合内容的中文诗词。",
+  "icon": "✦",
+  "tags": [],
+  "systemPrompt": "根据文本联想诗词，输出合适的诗词",
+  "examples": [],
+  "recommendedModel": null,
+  "generation": {
+    "temperature": 0.7,
+    "topP": 1.0,
+    "maxTokens": 1024
+  },
+  "dependencies": [],
+  "useProfileGeneration": true
+}

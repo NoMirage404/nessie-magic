@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "kind": "style",
+  "id": "style-2cdbae0b-5034-4d7f-ae97-64f80d6a94f7",
+  "name": "全部都是喵",
+  "author": "Mirage404",
+  "version": "1.0.0",
+  "description": "将原文逐字替换为「喵」，保留原有标点。",
+  "icon": "✦",
+  "tags": [],
+  "systemPrompt": "将文本内容逐字替换为喵，标点符号不变",
+  "examples": [],
+  "recommendedModel": null,
+  "generation": {
+    "temperature": 0.7,
+    "topP": 1.0,
+    "maxTokens": 1024
+  },
+  "dependencies": [],
+  "useProfileGeneration": true
+}

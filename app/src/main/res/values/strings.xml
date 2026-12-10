@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Nessie Magic</string>
+    <string name="home_title">快来试试小水怪魔法吧</string>
+    <string name="home_guide">拖动悬浮窗可以移动。点击输入框后输入文字再点击[本地]或[AI]进行处理预览，点击确认后自动回填至文本框。</string>
+    <string name="home_version">V%1$s</string>
+    <string name="ai_keep_ending">保留原文句尾标点</string>
+    <string name="ai_keep_ending_help">开启后，AI 保留原文末尾的问号、感叹号等。比如「好吗？」改写为「可乎？」。「晚安」原本没有句号，结果也会去掉 AI 补上的句号。关闭后保留 AI 返回的标点。此设置也用于流程中的 AI 步骤。</string>
+    <string name="accessibility_description">仅为你启用的文本规则、风格和工作流读取当前获得焦点的普通输入框。密码、安全内容和排除的应用不处理。回填前始终预览并确认；在线处理只向你配置的 API 发送文本。不自动发送消息，不保存输入历史。</string>
+</resources>

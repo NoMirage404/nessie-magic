@@ -1,0 +1,4 @@
+{
+  "schemaVersion": 1, "kind": "workflow", "id": "classical-emoticon", "name": "文言文后追加本地规则", "version": "1.0.0",
+  "steps": [{"type": "AI", "resourceId": "classical"}, {"type": "RULE", "resourceId": "starter"}], "triggerId": "idle", "dependencies": ["classical", "starter", "idle"]
+}

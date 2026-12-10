@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Nessie Magic</string>
+    <string name="home_title">Try a little Nessie magic</string>
+    <string name="home_guide">Drag the toolbar to move it. Type in a text field, then tap [本地] or [AI] to preview the result. Confirm to write it back to the field.</string>
+    <string name="home_version">V%1$s</string>
+    <string name="ai_keep_ending">Keep original ending punctuation</string>
+    <string name="ai_keep_ending_help">Keep the original question marks, exclamation marks, and other supported ending punctuation. When the original ends without punctuation, remove periods added by AI. Turn this off to keep the model output as returned. This also applies to AI steps in workflows.</string>
+    <string name="accessibility_description">Reads only the focused ordinary editor for the rules and workflows you enable. Passwords, sensitive content and excluded apps are blocked. Review and confirm every edit before applying. Online processing sends text only to your configured API. Never sends messages or stores input history.</string>
+</resources>
