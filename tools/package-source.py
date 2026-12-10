@@ -7,7 +7,7 @@ root = Path(__file__).resolve().parent.parent
 out = root / 'dist'
 out.mkdir(exist_ok=True)
 root_files = [
-    'README.md', 'AGENTS.md', 'CHANGELOG.md', 'PRIVACY.md', 'CONTRIBUTING.md',
+    'README.md',
     'THIRD_PARTY_NOTICES.md', 'LICENSE', '.gitignore',
     'settings.gradle.kts', 'build.gradle.kts', 'gradle.properties', 'gradlew', 'gradlew.bat',
 ]

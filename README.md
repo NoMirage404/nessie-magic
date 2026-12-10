@@ -6,7 +6,7 @@
 这是一个娱乐向工具，
 请不要较真，和朋友聊天，突然冒出这么个想法。
 于是抽时间压力codex做了个。
-目前不知道为什么，大陆版微信是用不了的，大陆版节点的焦点、可见、可编辑和启用标记全都为假，也没有回填动作。但是play版微信又可以用。
+实测中 Play 版微信可用，部分大陆版微信环境的聊天输入框无法回填。详见 [兼容性](docs/COMPATIBILITY.md)。
 使用用户现有的输入法，不需要 Root、Shizuku、ADB 或厂商私有接口。GPL-3.0-only，通过 GitHub Releases 分发；无账号、广告、遥测或官方中转服务器。
 
 最低支持 Android 9（API 28），Android 13+ 可使用无障碍输入法接口核对组词和选区。设备验证及限制见 [验证记录](docs/VALIDATION.md) 和 [兼容性](docs/COMPATIBILITY.md)。
@@ -28,10 +28,10 @@
 
 ## 安装与使用
 
-1. 安装 `Nessie-Magic-1.2-release.apk`。已安装 V1.0 或 V1.1 正式版的用户可以直接覆盖升级。若旧流程引用已移除的内置风格，可在「流程」里为该步骤选择替代资源。
+1. V1.2 APK 发布后，可在 [GitHub Releases](https://github.com/NoMirage404/nessie-magic/releases) 下载 `Nessie-Magic-1.2-release.apk`。已安装 V1.0 或 V1.1 正式版的用户可以直接覆盖升级。若旧流程引用已移除的内置风格，可在「流程」里为该步骤选择替代资源。
 2. 在系统无障碍设置中启用 Nessie Magic。Android 13+ 对旁加载应用可能要求在应用详情菜单中手动“允许受限设置”。
 3. 保留原输入法，在其他应用的普通输入框输入“晚安”或 `/gg`，点击悬浮栏“本地”，核对预览后回填。
 4. 在线 AI 需先自行配置协议、服务地址、密钥和模型。选好风格后点击悬浮栏“AI”，在预览面板查看请求状态和结果，再确认回填。
-5. 自动处理默认关闭（仅在Android17 Chrome浏览器搜索栏测试过）开启后仅在组词与输入连接可核对时自动生成预览，写入仍须确认。Android 9–12 使用手动预览。工具不会点击发送。自绘、受保护、WebView 或未正确实现无障碍编辑能力的输入框可能拒绝操作。
+5. 自动处理默认关闭。开启后仅在组词与输入连接可核对时自动生成预览，写入仍须确认。Android 9–12 使用手动预览。工具不会点击发送。自绘、受保护、WebView 或未正确实现无障碍编辑能力的输入框可能拒绝操作。
 
-[模块接口](docs/ARCHITECTURE.md) · [资源格式](docs/RESOURCE_FORMAT.md) · [隐私](PRIVACY.md) · [路线图](docs/ROADMAP.md) · [贡献](CONTRIBUTING.md) · [更新记录](CHANGELOG.md) · [第三方许可](THIRD_PARTY_NOTICES.md)。
+[许可证](LICENSE) · [第三方许可](THIRD_PARTY_NOTICES.md)

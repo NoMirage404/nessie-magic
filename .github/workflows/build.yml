@@ -16,14 +16,6 @@ jobs:
       - run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
       - run: chmod +x gradlew
       - run: ./gradlew :core:test :app:testDebugUnitTest :app:lintDebug :app:assembleDebug :app:assemblePreview :test-editor:assembleDebug :app:assembleDebugAndroidTest :test-editor:assembleDebugAndroidTest --no-daemon
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: build-and-test-results
-          path: |
-            app/build/outputs/apk/preview/*.apk
-            app/build/reports/
-            core/build/reports/tests/
   device:
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
@@ -59,10 +51,3 @@ jobs:
             adb shell settings put secure accessibility_enabled 1
             adb shell am start -n org.inputweave.app/.ui.MainActivity
             ./gradlew :test-editor:connectedDebugAndroidTest --no-daemon
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: device-test-results-${{ matrix.api-level }}
-          path: |
-            app/build/reports/androidTests/
-            test-editor/build/reports/androidTests/
